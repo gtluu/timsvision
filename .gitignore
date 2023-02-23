@@ -4,3 +4,5 @@ prototype/
 venv/
 timsvisions_extension.sqlite
 upload/
+config.bat
+node_modules
